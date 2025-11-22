@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Telegram.Bot" Version="22.7.5" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\PeluqueriaPlus.Entities\PeluqueriaPlus.Entities.csproj" />
+    <ProjectReference Include="..\PeluqueriaPlus.DAL\PeluqueriaPlus.DAL.csproj" />
+  </ItemGroup>
+</Project>
